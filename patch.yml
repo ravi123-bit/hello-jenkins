@@ -1,0 +1,10 @@
+---
+- name: Patching servers
+  hosts: appservers
+  become: yes
+  tasks:
+    - name: Run yum update
+      yum:
+        name: '*'
+        state: latest
+
